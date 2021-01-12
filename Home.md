@@ -1,3 +1,3 @@
-Welcome to the datascience wiki!
+## Welcome to epiSphere's DataScience wiki!
 
-Please create a page with your name where you keep your project episphere facing updates
+We don't always know what each of us is up to, even if we can spy on each-others github activity. The primary purpose of this Wiki is for [team members](https://episphere.github.io/datascience) to maintain an updated page of what your projects are about. No need to be exhaustive about it, keeping annotated links is a great start. Please start by creating a page with your name.
